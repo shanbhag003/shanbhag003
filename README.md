@@ -1,10 +1,11 @@
 # Hi, I'm Kartik Shanbhag 👋
 
-**Senior Associate PM @ Sportz Interactive** · sports broadcast & live-event platforms · now building AI agent systems end to end
+**Senior Associate PM @ Sportz Interactive** · building real-time data platforms and live event systems at broadcast scale · now trying to building AI agent systems end to end.
 
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://shanbhag003.medium.com/)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/shanbhag003)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-shanbhag-b29806129/)
+[![GMail](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](mailto:kshanbhag231@gmail.com)
 
 For years my job has been writing specs for engineers to build. Lately I've also been the one building — three AI automation systems below, each taken from spec to live deployment, on my own.
 
@@ -26,7 +27,7 @@ Live cricket match data → Claude → two persona-specific briefings (Analyst v
 - Reverse-engineered undocumented ESPN endpoints, including a User-Agent-based 403 and a genuine data trap where ESPN mirrors bowling overs onto the team that hasn't batted yet
 
 ### ⚽ [Premier League Supercomputer](https://github.com/shanbhag003/pl-supercomputer)
-An expected-goals model that simulates the rest of the season 20,000 times, refits itself after every gameweek, and grades its own past predictions against the bookmakers.
+An expected-goals model that simulates the rest of the season 20,000 times, refits itself after every gameweek and grades its own past predictions against the bookmakers.
 
 - Match predictions land within **1.1% of closing-market accuracy** (RPS 0.2037 vs. 0.2015) across 1,520 held-out matches
 - Every proposed enhancement run through a walk-forward backtest — three were built, measured, and shipped **disabled** because they made predictions worse, and the results are documented rather than hidden
@@ -43,6 +44,6 @@ An autonomous Fantasy Premier League manager: scores ~570 players, plans transfe
 
 ## Background
 
-Sports tech PM since 2021, across JioStar, SonyLIV, and Sportz Interactive — enterprise/B2B delivery to broadcast and live-event clients, not consumer SaaS. Currently exploring technical PM / TPM roles at the intersection of agentic AI and delivery.
+Senior Associate PM at Sportz Interactive since 2021, delivering sports dat APIs for broadcast, publishers, tech giants and live-event platforms for clients including JioStar and SonyLIV.
 
-Reach me on [Medium](https://shanbhag003.medium.com/) or [X](https://twitter.com/shanbhag003).
+Reach me on [Gmail](mailto:kshanbhag231@gmail.com) [Medium](https://shanbhag003.medium.com/) or [X](https://twitter.com/shanbhag003).
