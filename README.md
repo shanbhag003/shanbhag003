@@ -5,7 +5,7 @@
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://shanbhag003.medium.com/)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/shanbhag003)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-shanbhag-b29806129/)
-[![GMail](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](mailto:kshanbhag231@gmail.com)
+[![GMail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kshanbhag231@gmail.com)
 
 For years my job has been writing specs for engineers to build. Lately I've also been the one building — three AI automation systems below, each taken from spec to live deployment, on my own.
 
