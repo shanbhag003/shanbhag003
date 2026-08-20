@@ -4,17 +4,15 @@
 
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://shanbhag003.medium.com/)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/shanbhag003)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](#)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)](#)
-[![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-shanbhag-b29806129/)
 
 For years my job has been writing specs for engineers to build. Lately I've also been the one building — three AI automation systems below, each taken from spec to live deployment, on my own.
 
 ## Why this repo exists
 
-Most of my PM work lives in tools you can't see — RAID logs, Jira boards, discovery docs. This is the part you can see: agentic AI systems I designed, built, and shipped myself, cloud-only (GitHub Actions, Render, AWS Lambda — free tiers), no local dev environment when I started.
+Most of my PM work lives in tools you can't see — RAID logs, Jira boards, discovery docs. This is the part you can see: AI systems I designed, built and shipped myself, cloud-only (GitHub Actions, Render, AWS Lambda — free tiers), no local dev environment when I started.
 
-The throughline across all three: **treat an LLM call like an expensive, fallible dependency, not a free oracle.** Gate it, validate what goes into it, cap what it's allowed to decide on its own, and log everything so a failure is visible instead of silent.
+The throughline across all three: **treat an LLM call like an expensive, fallible dependency, not a free oracle.** Gate it, validate what goes into it, cap what it's allowed to decide on its own and log everything so a failure is visible instead of silent.
 
 ---
 
@@ -34,7 +32,7 @@ An expected-goals model that simulates the rest of the season 20,000 times, refi
 - Every proposed enhancement run through a walk-forward backtest — three were built, measured, and shipped **disabled** because they made predictions worse, and the results are documented rather than hidden
 - Runs free on GitHub Actions; unattended failure handling treats every external data source as unreliable (shape checks, atomic writes, result-count guards against silent data corruption)
 
-### 🎮 [FPL Bot](https://github.com/shanbhag003/fpl-bot)
+### 🎮 [FPL Bot](https://github.com/shanbhag003/fpl-auto-manager)
 An autonomous Fantasy Premier League manager: scores ~570 players, plans transfers, picks the XI and captain, submits everything, and emails the reasoning.
 
 - Built two separate scoring models, because "who to own" (a 5-gameweek question) and "who to start" (a this-week question) are genuinely different problems — one number couldn't answer both
