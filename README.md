@@ -26,6 +26,8 @@ Live cricket match data → Claude → two persona-specific briefings (Analyst v
 - Format-aware thresholds, because a T20's over 10 and a Test's over 10 mean completely different things (and the Test's real trigger, the second new ball, falls on over 80 — a plain modulo rule would miss it)
 - Reverse-engineered undocumented ESPN endpoints, including a User-Agent-based 403 and a genuine data trap where ESPN mirrors bowling overs onto the team that hasn't batted yet
 
+<img src="docs/cricket-digest-console.png" width="700" alt="Cricket Digest Console showing live match state and Analyst/Fan digests">
+
 ### ⚽ [Premier League Supercomputer](https://github.com/shanbhag003/pl-supercomputer)
 An expected-goals model that simulates the rest of the season 20,000 times, refits itself after every gameweek and grades its own past predictions against the bookmakers.
 
@@ -33,12 +35,16 @@ An expected-goals model that simulates the rest of the season 20,000 times, refi
 - Every proposed enhancement run through a walk-forward backtest — three were built, measured, and shipped **disabled** because they made predictions worse, and the results are documented rather than hidden
 - Runs free on GitHub Actions; unattended failure handling treats every external data source as unreliable (shape checks, atomic writes, result-count guards against silent data corruption)
 
+<img src="docs/pl-supercomputer-table.png" width="500" alt="2026-27 Premier League predictions table with xPTS, title and relegation odds">
+
 ### 🎮 [FPL Bot](https://github.com/shanbhag003/fpl-auto-manager)
 An autonomous Fantasy Premier League manager: scores ~570 players, plans transfers, picks the XI and captain, submits everything, and emails the reasoning.
 
 - Built two separate scoring models, because "who to own" (a 5-gameweek question) and "who to start" (a this-week question) are genuinely different problems — one number couldn't answer both
 - When FPL retired its login endpoint mid-build, the fix wasn't a patch — it was redesigning the failure path so the bot now emails the same decisions for manual entry instead of failing silently
 - Claude reads team news via web search but can only ever **lower** a player's projection, never raise it — bounding how much damage one bad LLM judgment call can do
+
+<img src="docs/fpl-bot-poster.png" width="400" alt="Generated squad poster showing the bot's Gameweek 1 picks with projected points">
 
 ---
 
