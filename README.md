@@ -50,6 +50,6 @@ An autonomous Fantasy Premier League manager: scores ~570 players, plans transfe
 
 ## Background
 
-Senior Associate PM at Sportz Interactive since 2021, delivering sports dat APIs for broadcast, publishers, tech giants and live-event platforms for clients including JioStar and SonyLIV.
+Senior Associate PM at Sportz Interactive since 2021, delivering sports data APIs for broadcast, publishers, tech giants and live-event platforms for clients including JioStar and SonyLIV.
 
 Reach me on [Gmail](mailto:kshanbhag231@gmail.com) [Medium](https://shanbhag003.medium.com/) or [X](https://twitter.com/shanbhag003).
