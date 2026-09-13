@@ -47,13 +47,15 @@ An autonomous Fantasy Premier League manager: scores ~570 players, plans transfe
 <img src="docs/fpl-bot-poster.png" width="400" alt="Generated squad poster showing the bot's Gameweek 1 picks with projected points">
 
 ### 🔎 [Player Scout](https://github.com/shanbhag003/player-scout)
-Search a footballer and see who else plays like them — five seasons of the big-five leagues reduced to per-90 metrics, league-adjusted, compressed with PCA, and ranked by similarity, all served free from GitHub Pages. **[Live](https://shanbhag003.github.io/player-scout/)**
+Search a footballer and see who else plays like them — five seasons of the big-five leagues reduced to per-90 metrics, league-adjusted, compressed with PCA, and ranked by similarity, all served free from GitHub Pages.
+
+[![Live site](https://img.shields.io/badge/Live-shanbhag003.github.io%2Fplayer--scout-2ea44f?style=flat)](https://shanbhag003.github.io/player-scout/)
 
 - The obvious data source vanished mid-build — FBref lost its Opta feed in January 2026 — so the master table is stitched from two feeds with no shared player ID, matched on name, club and minutes across six passes; minutes-within-a-club-season turns out to be near-unique, which rescues the players fuzzy name-matching can't
 - Similarity is only trusted because it's tested: a split-half check asks whether a player's own later seasons rank near his earlier ones, and **goalkeepers are deliberately left unranked** because on that test they scored at chance — a blank state beats a confident wrong answer
 - A reviewer's two critiques were both right and both measured, not argued — league adjustment is fitted per-metric-per-league (Ligue 1 inflates xG but suppresses key passes), and the PCA cut-off moved from a round 80% to an empirically-chosen count after testing showed low-variance components were carrying real signal, not noise
 
-<img src="docs/screenshots/03-profile.png" width="700" alt="Player Scout profile: percentile radar, per-90 detail and season history for a searched player">
+<img src="docs/player-scout-profile.png" width="700" alt="Player Scout profile: percentile radar, per-90 detail and season history for a searched player">
 
 ---
 
